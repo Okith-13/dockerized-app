@@ -1,6 +1,6 @@
 # Dockerized Full Stack App
 
-A minimal full-stack task manager built with **React** (frontend) and **Node.js / Express** (backend), fully containerized with **Docker** and orchestrated with **Docker Compose**.
+A simple full-stack task manager built with **React** (frontend) and **Node.js / Express** (backend), fully containerized with **Docker** and orchestrated with **Docker Compose**.
 
 ## Stack
 
