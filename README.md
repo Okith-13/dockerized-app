@@ -102,18 +102,3 @@ docker compose exec backend sh
         ├── App.js
         └── App.css
 ```
-
-## What You Learn
-
-- **Dockerfile** — multi-stage builds for both frontend and backend
-- **Docker Compose** — multi-container orchestration with networking, health checks, and dependency ordering
-- **Nginx reverse proxy** — serving a React SPA and proxying API requests
-- **Container networking** — services communicating by name on a bridge network
-- **Non-root containers** — running Node.js as a least-privilege user
-
-## Extending This Project
-
-- Add a **PostgreSQL** service to `docker-compose.yml` for persistent storage
-- Add a `.env` file and use `env_file:` in Compose for secrets
-- Push images to Docker Hub and deploy to a VPS or cloud
-- Add a CI workflow (GitHub Actions) to build and test on every push
