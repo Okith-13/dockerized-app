@@ -30,7 +30,7 @@ Both services share a Docker bridge network (`app-network`). Nginx proxies all `
 
 ```bash
 # 1. Clone the repo
-git clone <your-repo-url>
+git clone https://github.com/Okith-13/dockerized-app.git
 cd dockerized-app
 
 # 2. Build and start all containers
